@@ -33,5 +33,7 @@ EDA-driven loan segmentation helps:
 
 This study demonstrates the critical role of Exploratory Data Analysis in understanding and preparing loan datasets for default segmentation. Through systematic data cleaning, feature selection, and transformation, the project successfully uncovers meaningful patterns in borrower behavior. EDA lays the groundwork for building robust machine learning models for credit risk prediction.
 
+Refer artical: https://medium.com/@akshaya1600/from-data-to-decisions-exploring-loan-default-patterns-with-advanced-eda-a6961106d8d5
+
 🛠️ Tech Stack # Python # Pandas # NumPy # Matplotlib # Seaborn # Jupyter Notebook
  
